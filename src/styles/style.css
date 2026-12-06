@@ -399,7 +399,9 @@ li a {
     background-color: var(--color-creme);
     padding: 25px 20px 60px;
     overflow: hidden;
+    padding-bottom: 340px;
 }
+
 
 .sobremesas h2 {
     font-family: var(--font-title);
@@ -507,5 +509,4 @@ li a {
     padding: 6px 12px;
     border-radius: 7px;
 }
-
 
