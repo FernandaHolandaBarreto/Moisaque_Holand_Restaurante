@@ -147,3 +147,147 @@ li a {
     border-radius: 10px;
 }
 
+/* DESTAQUES */
+
+.destaques {
+    background-color: var(--color-primary);
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    gap: 33px;
+    padding: 88px 15px;
+}
+
+/* CARDS */
+
+.card-destaque {
+    position: relative;
+
+    width: 440px;
+    height: 411px;
+
+    border-radius: 10px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.card-destaque-brasileiro {
+    position: relative;
+
+    width: 440px;
+    height: 411px;
+
+    border-radius: 10px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+/* IMAGENS */
+
+.card-destaque img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card-destaque-brasileiro img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* SOMBREAMENTO */
+
+.card-destaque::after,
+.card-destaque-brasileiro::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.15) 0%,
+        rgba(0, 0, 0, 0.67) 100%
+    );
+
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* CONTEÚDO GERAL */
+
+.card-conteudo-portugal,
+.card-conteudo-brasileiro,
+.card-conteudo-italiano {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    color: var(--color-light);
+    font-family: var(--font-body);
+
+    z-index: 2;
+}
+
+/* PORTUGUÊS */
+
+.card-conteudo-portugal {
+    left: 20px;
+    right: 20px;
+    padding: 15px 5px;
+}
+
+/* BRASILEIRO */
+
+.card-conteudo-brasileiro {
+    left: 8px;
+    right: 8px;
+    padding: 20px 0;
+}
+
+/* ITALIANO */
+
+.card-conteudo-italiano {
+    left: 20px;
+    right: 20px;
+    padding: 10px 5px;
+}
+
+/* TÍTULOS */
+
+.card-destaque h2,
+.card-destaque-brasileiro h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+/* DESCRIÇÕES */
+
+.card-destaque p,
+.card-destaque-brasileiro p {
+    font-size: 18px;
+    line-height: 1.4;
+    margin-bottom: 25px;
+}
+
+/* BOTÃO DETALHES */
+
+.btn-detalhes {
+    display: inline-block;
+
+    background-color: var(--color-roxosuave);
+
+    padding: 15px 25px;
+    border-radius: 25px;
+    color: var(--color-light);
+    text-decoration: none;
+    font-family: var(--font-body);
+    font-weight: bold;
+
+
+}
+
