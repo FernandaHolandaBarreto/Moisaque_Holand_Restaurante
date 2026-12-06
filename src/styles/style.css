@@ -302,7 +302,7 @@ li a {
 
 .titulo-bebidas {
     font-family: var(--font-title);
-    font-size: 32px;
+    font-size: 50px;
     font-weight: normal;
     color: var(--color-roxoprofundo);
     margin-bottom: 15px;
@@ -392,3 +392,6 @@ li a {
     padding: 6px 12px;
     border-radius: 7px;
 }
+
+
+
