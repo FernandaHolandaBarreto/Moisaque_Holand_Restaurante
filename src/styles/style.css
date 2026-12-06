@@ -40,3 +40,44 @@ li a{
     font-family: var(--font-body);
 }
 
+
+
+/* CATEGORIAS */
+
+.categorias {
+    width: 128;
+    min-height: 135px;
+
+    background-color: var(--color-roxoprofundo);
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    gap: 35px;
+    padding: 19px 14px;
+
+}
+
+.categoria {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 75px;
+    gap: 5px;
+
+    color: var(--color-light);
+    font-family: var(--font-body);
+    font-size: 15px;
+}
+
+.categoria img {
+    width: 77px;
+    height: 67px;
+
+    object-fit: cover;
+    border-radius: 10px;
+}
+
