@@ -510,3 +510,136 @@ li a {
     border-radius: 7px;
 }
 
+/* ----- FOOTER ----- */
+
+.footer {
+    background-color: var(--color-primary);
+
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr 0.8fr 0.9fr;
+
+    gap: 40px;
+
+    width: 100%;
+    margin: 0;
+
+
+    padding: 15px 28px 70px;
+
+    color: var(--color-light);
+    font-family: var(--font-body);
+}
+
+
+/* LOGO E DESCRIÇÃO */
+
+.footer-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.footer-logo img {
+    width: 85px;
+    height: 85px;
+
+    object-fit: contain;
+
+    align-self: center;
+    margin-bottom: 10px;
+}
+
+.footer-logo p {
+    font-size: 17px;
+    line-height: 1.25;
+}
+
+
+/* MENU ALTERNATIVO */
+
+.footer-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+
+/* SOBRE NÓS */
+
+.footer-sobre {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+
+/* TÍTULOS */
+
+.footer h3 {
+    font-size: 17px;
+    font-weight: 500;
+    margin-bottom: 2px;
+}
+
+
+/* LINKS */
+
+.footer-menu a,
+.footer-sobre a {
+    color: var(--color-light);
+    text-decoration: none;
+    font-size: 17px;
+}
+
+
+/* REDES SOCIAIS */
+
+.footer-redes {
+    display: flex;
+    flex-direction: column;
+}
+
+.redes-icones {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    margin: 12px 0;
+}
+
+
+/* ÍCONES */
+
+.redes-icones a {
+    width: 47px;
+    height: 47px;
+
+    background-color: var(--color-douradochampagne);
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: 0.3s;
+}
+
+.redes-icones img {
+    width: 28px;
+    height: 28px;
+
+    object-fit: contain;
+}
+
+
+/* TEXTO DAS REDES SOCIAIS */
+
+.footer-redes p {
+    font-size: 17px;
+    line-height: 1.25;
+}
+
+
+
+
