@@ -291,3 +291,104 @@ li a {
 
 }
 
+
+/* SEÇÃO DE BEBIDAS */
+
+.secao-bebidas {
+    background-color: var(--color-creme);
+    padding: 25px 20px 60px;
+    overflow: hidden;
+}
+
+.titulo-bebidas {
+    font-family: var(--font-title);
+    font-size: 32px;
+    font-weight: normal;
+    color: var(--color-roxoprofundo);
+    margin-bottom: 15px;
+    text-shadow: 2px 3px 4px rgba(0, 0, 0, 0.25);
+}
+/* LISTA DE CARDS */
+
+
+.lista-bebidas {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 10px;
+    scroll-behavior: smooth;
+}
+
+/* CARDS */
+
+
+.card-bebida {
+    position: relative;
+    flex: 1 0 224px;
+    height: 260px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+
+/* IMAGENS */
+
+.card-bebida img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* SOMBREAMENTO */
+
+.card-bebida::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.10) 0%,
+        rgba(0, 0, 0, 0.75) 100%
+    );
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* CONTEÚDO */
+
+.conteudo-bebida {
+    position: absolute;
+    bottom: 15px;
+    left: 5px;
+    right: 5px;
+    z-index: 2;
+    color: var(--color-light);
+    font-family: var(--font-body);
+}
+
+.conteudo-bebida h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.conteudo-bebida p {
+    font-size: 11px;
+    line-height: 1.25;
+    margin-bottom: 8px;
+}
+
+/* BOTÃO */
+
+.btn-detalhes-bebida {
+    display: inline-block;
+    background-color: var(--color-roxosuave);
+    color: var(--color-light);
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 7px;
+}
