@@ -1,6 +1,7 @@
+
 @import url("./global.css");
 
-header{
+header {
     display: flex;
     justify-content: space-around;
     align-items: center;
@@ -8,30 +9,28 @@ header{
     padding: 15px 0;
 }
 
-ul{
+ul {
     display: flex;
     list-style: none;
     gap: 20px;
 }
 
-li a{
+li a {
     color: var(--color-light);
     text-decoration: none;
     font-family: var(--font-body);
 }
 
-
-.btn-primary{
+.btn-primary {
     background-color: var(--color-douradochampagne);
     padding: 10px 20px;
     border-radius: 10px;
     color: var(--color-light);
     text-decoration: none;
     font-family: var(--font-body);
-    
 }
 
-.btn-outline{
+.btn-outline {
     border: 2px solid var(--color-douradochampagne);
     padding: 8px 25px;
     border-radius: 10px;
@@ -40,14 +39,84 @@ li a{
     font-family: var(--font-body);
 }
 
+/* BANNER PRINCIPAL */
 
+.banner {
+    width: 100%;
+    height: 430px;
+    position: relative;
+    overflow: hidden;
+}
+
+.banner-imagem {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    filter: brightness(60%);
+    z-index: 0;
+}
+
+.banner-conteudo {
+    position: relative;
+    z-index: 1;
+    padding: 20px 5%;
+    max-width: 540px;
+    color: var(--color-light);
+}
+
+.banner-conteudo h1 {
+    font-family: var(--font-title);
+    font-size: 54px;
+    font-weight: normal;
+    white-space: nowrap;
+    margin-bottom: 35px;
+}
+
+.banner-conteudo p {
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.4;
+    max-width: 420px;
+}
+
+.banner-botoes {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    margin-top: 80px;
+}
+
+.banner-botoes a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 105px;
+    height: 44px;
+    padding: 0 20px;
+    border-radius: 10px;
+    font-family: var(--font-body);
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+}
+
+.btn-destaques {
+    background-color: var(--color-douradochampagne);
+    border: 2px solid var(--color-douradochampagne);
+}
+
+.btn-sobre {
+    background-color: transparent;
+    border: 2px solid var(--color-douradochampagne);
+}
 
 /* CATEGORIAS */
 
 .categorias {
-    width: 128;
+    width: 100%;
     min-height: 135px;
-
     background-color: var(--color-roxoprofundo);
 
     display: flex;
@@ -56,7 +125,6 @@ li a{
 
     gap: 35px;
     padding: 19px 14px;
-
 }
 
 .categoria {
@@ -64,7 +132,6 @@ li a{
     flex-direction: column;
     align-items: center;
     justify-content: center;
-
     min-width: 75px;
     gap: 5px;
 
@@ -76,7 +143,6 @@ li a{
 .categoria img {
     width: 77px;
     height: 67px;
-
     object-fit: cover;
     border-radius: 10px;
 }
