@@ -393,5 +393,119 @@ li a {
     border-radius: 7px;
 }
 
+/* SEÇÃO DE SOBREMESAS */
+
+.sobremesas {
+    background-color: var(--color-creme);
+    padding: 25px 20px 60px;
+    overflow: hidden;
+}
+
+.sobremesas h2 {
+    font-family: var(--font-title);
+    font-size: 50px;
+    font-weight: normal;
+    color: var(--color-roxoprofundo);
+    margin-bottom: 15px;
+    text-shadow: 2px 3px 4px rgba(0, 0, 0, 0.25);
+}
+
+
+/* LISTA DE CARDS */
+
+.sobremesas-cards {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 10px;
+    scroll-behavior: smooth;
+}
+
+
+/* CARDS */
+
+.sobremesas-cards .card {
+    position: relative;
+    flex: 1 0 224px;
+    height: 260px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+
+/* IMAGENS */
+
+.sobremesas-cards .card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* SOMBREAMENTO */
+
+.sobremesas-cards .card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.10) 0%,
+        rgba(0, 0, 0, 0.75) 100%
+    );
+    z-index: 1;
+    pointer-events: none;
+}
+
+
+/* CONTEÚDO */
+
+.conteudo-card-cheesecake-de-morango,
+.conteudo-card-mousse-maracuja,
+.conteudo-card-cheesecake-de-mirtilo,
+.conteudo-card-pavlova,
+.conteudo-card-petit-gateu {
+    position: absolute;
+    bottom: 15px;
+    left: 5px;
+    right: 5px;
+    z-index: 2;
+    color: var(--color-light);
+    font-family: var(--font-body);
+}
+
+
+/* TÍTULOS */
+
+.sobremesas-cards .card h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+
+/* DESCRIÇÕES */
+
+.sobremesas-cards .card p {
+    font-size: 11px;
+    line-height: 1.25;
+    margin-bottom: 8px;
+}
+
+
+/* BOTÕES */
+
+.sobremesas-cards .card a {
+    display: inline-block;
+    background-color: var(--color-roxosuave);
+    color: var(--color-light);
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 7px;
+}
 
 
